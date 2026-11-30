@@ -1,6 +1,8 @@
 # AgentPlat packages this default favicon directly from source without LFS hydration.
 favicon.png -filter -diff -merge -text
 
-# Keep the two site assets directly available to static hosting and preview builds.
+# Keep the site assets directly available to static hosting and preview builds.
 nyepi-hero.png -filter -diff -merge -text
+ilmar-ammarullah.jpg -filter -diff -merge -text
+laporan.pdf -filter -diff -merge -text
 proposal.pdf -filter -diff -merge -text
