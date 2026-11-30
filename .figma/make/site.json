@@ -1,0 +1,12 @@
+{
+  "title": "Sunyi Yang Di Usik",
+  "language": "id",
+  "description": "Explore a modern Indonesian blog documenting a Nyepi controversy through an in-depth article, student member profiles, podcast, infographic video, and proposal.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
