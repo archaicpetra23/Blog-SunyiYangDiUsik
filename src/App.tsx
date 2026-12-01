@@ -3,12 +3,12 @@ import { useEffect, useState } from 'react'
 const sections = ['cerita', 'narasumber', 'anggota', 'podcast', 'videografis', 'laporan', 'proposal'] as const
 
 const members = [
-  ['Viren Chandru Kumar', '2510101021'],
-  ['Bijan Lungga Bhasmara', '2510101028'],
-  ['Frederic Emmanuel', '2510101002'],
-  ['Razan Rafi Akmaluzzuhair', '2510101014'],
-  ['Inas Tsabitah Dien', '2510101005'],
-  ['Shantita Prometta', '2510101020'],
+  { name: 'Viren Chandru Kumar', id: '2510101021', portfolioUrl: 'https://portofolio-alpha-black-76.vercel.app/' },
+  { name: 'Bijan Lungga Bhasmara', id: '2510101028' },
+  { name: 'Frederic Emmanuel', id: '2510101002' },
+  { name: 'Razan Rafi Akmaluzzuhair', id: '2510101014', portfolioUrl: 'https://razanprojects.online' },
+  { name: 'Inas Tsabitah Dien', id: '2510101005', portfolioUrl: 'https://portfolio-tsabitah.vercel.app/' },
+  { name: 'Shantita Prometta', id: '2510101020' },
 ]
 
 const Arrow = ({ diagonal = false }: { diagonal?: boolean }) => (
@@ -266,13 +266,24 @@ export default function App() {
               <p className="max-w-xs text-sm leading-6 text-[#4c5752]">Tim di balik riset, penulisan, audio, dan visual proyek Sunyi Yang Diusik.</p>
             </div>
             <div className="reveal grid md:grid-cols-2">
-              {members.map(([name, id], index) => (
+              {members.map(({ name, id, portfolioUrl }, index) => (
                 <article key={id} className="group flex items-center gap-5 border-b border-[#182421]/20 py-6 md:odd:border-r md:odd:pr-8 md:even:pl-8">
                   <span className="grid size-10 shrink-0 place-items-center rounded-full border border-[#182421]/30 font-serif italic transition-colors group-hover:bg-[#182421] group-hover:text-[#f2efe7]">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <div>
-                    <h3 className="font-serif text-2xl leading-tight">{name}</h3>
+                    {portfolioUrl ? (
+                      <a
+                        href={portfolioUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="font-serif text-2xl leading-tight underline decoration-transparent underline-offset-4 transition-colors hover:text-[#b4573f] hover:decoration-[#b4573f]"
+                      >
+                        {name}
+                      </a>
+                    ) : (
+                      <h3 className="font-serif text-2xl leading-tight">{name}</h3>
+                    )}
                     <p className="mt-1 text-[11px] tracking-[.18em] opacity-55">{id}</p>
                   </div>
                 </article>
