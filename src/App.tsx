@@ -3,12 +3,12 @@ import { useEffect, useState } from 'react'
 const sections = ['cerita', 'narasumber', 'anggota', 'podcast', 'videografis', 'laporan', 'proposal'] as const
 
 const members = [
+  { name: 'Frederic Emmanuel', id: '2510101002' },
+  { name: 'Inas Tsabitah Dien', id: '2510101005', portfolioUrl: 'https://portfolio-tsabitah.vercel.app/' },
+  { name: 'Razan Rafi Akmaluzzuhair', id: '2510101014', portfolioUrl: 'https://razanprojects.online' },
+  { name: 'Shantita Prometta', id: '2510101020', portfolioUrl: 'https://portofolio-shan.vercel.app/' },
   { name: 'Viren Chandru Kumar', id: '2510101021', portfolioUrl: 'https://portofolio-alpha-black-76.vercel.app/' },
   { name: 'Bijan Lungga Bhasmara', id: '2510101028' },
-  { name: 'Frederic Emmanuel', id: '2510101002' },
-  { name: 'Razan Rafi Akmaluzzuhair', id: '2510101014', portfolioUrl: 'https://razanprojects.online' },
-  { name: 'Inas Tsabitah Dien', id: '2510101005', portfolioUrl: 'https://portfolio-tsabitah.vercel.app/' },
-  { name: 'Shantita Prometta', id: '2510101020' },
 ]
 
 const Arrow = ({ diagonal = false }: { diagonal?: boolean }) => (
